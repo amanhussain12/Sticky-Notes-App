@@ -1,0 +1,50 @@
+.otp-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #020617, #020617);
+}
+
+.otp-card {
+  width: 340px;
+  padding: 30px;
+  background: #020617;
+  border-radius: 14px;
+  box-shadow: 0 0 40px rgba(59, 130, 246, 0.3);
+}
+
+.otp-card h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.otp-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background: transparent;
+  color: white;
+}
+
+.otp-card button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.error {
+  background: #7f1d1d;
+  color: white;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  text-align: center;
+}
